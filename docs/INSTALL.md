@@ -4,7 +4,7 @@ These instructions are for computing students and new technical interns who unde
 
 ## Things you need
 
-* Python 3.10 or newer.
+* Python **3.10 or newer**. LogLens only uses the Python standard library. No `pip install` or third-party dependencies are needed.
 * A network connection to download the project files from GitHub.
 * A CSV file containing logs from your computer or a work system, or the included [sample file](../data/sample_logs.csv).
 

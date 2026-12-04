@@ -4,7 +4,7 @@ LogLens is a simple program that counts records in your logs. It is useful for c
 
 ## Requirements
 
-Python 3.10 or newer
+LogLens requires Python **3.10 or newer** and only uses the Python standard library. No `pip install` or third-party dependencies are needed.
 
 ## Get started
 
